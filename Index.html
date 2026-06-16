@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel J Fashion</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg, #000, #555);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: black;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+section {
+    max-width: 1000px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Daniel J</h1>
+<p>Premium Fashion • Modern Style • Confidence</p>
+<a href="#collection" class="btn">View Collection</a>
+</header>
+
+<section>
+<h2>About Daniel J</h2>
+<p>
+Daniel J brings you premium fashion, stylish clothing,
+quality accessories, and a modern shopping experience.
+</p>
+</section>
+
+<section id="collection">
+<h2>Featured Collection</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Luxury Shirts</h3>
+<p>Elegant designs for every occasion.</p>
+</div>
+
+<div class="card">
+<h3>Smart Trousers</h3>
+<p>Comfort, quality and style.</p>
+</div>
+
+<div class="card">
+<h3>Shoes & Accessories</h3>
+<p>Complete your perfect look.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+<h2>Visit Us</h2>
+<p>Store Location: Orange Farm Mall</p>
+<p>WhatsApp: 000 000 0000</p>
+<a href="#" class="btn">Contact Us</a>
+</section>
+
+<footer>
+© 2026 Daniel J Fashion
+</footer>
+
+</body>
+</html>
